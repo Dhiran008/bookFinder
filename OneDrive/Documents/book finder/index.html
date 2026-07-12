@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVerse | Premium Book Finder</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="bg-animation"></div>
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h2>BookVerse</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#">Trending</a></li>
+
+<li><a href="#" id="favoritesLink">Favorites</a></li>
+
+<li><a href="#">About</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>
+Discover Your Next
+<span>Favorite Book</span>
+</h1>
+
+<p>
+
+Search over millions of books from Google Books API.
+
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search books...">
+
+<button id="searchBtn">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+
+<div class="chips">
+
+<button class="chip">Java</button>
+
+<button class="chip">Python</button>
+
+<button class="chip">React</button>
+
+<button class="chip">AI</button>
+
+<button class="chip">History</button>
+
+<button class="chip">Finance</button>
+
+<button class="chip">Machine Learning</button>
+
+</div>
+
+</section>
+
+<section class="results">
+
+<h2>
+
+Popular Books
+
+</h2>
+
+<div id="books" class="books-grid">
+
+</div>
+
+</section>
+
+<div class="loader" id="loader">
+
+<div class="spinner"></div>
+
+</div>
+
+<div id="bookModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close">&times;</span>
+
+        <div id="modalBody"></div>
+
+    </div>
+
+</div>
+<script src="js/script.js"></script>
+
+</body>
+</html>
